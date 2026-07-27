@@ -1,0 +1,53 @@
+{
+  "delay_units": "MICRO_SECOND",
+  "streams": [
+    {
+      "id": 0,
+      "name": "H0",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 5000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 5000,
+      "redundancy": 0
+    },
+    {
+      "id": 1,
+      "name": "M1",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 5000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 5000,
+      "redundancy": 0
+    },
+    {
+      "id": 2,
+      "name": "BE",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 100000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 0,
+      "size": 1500,
+      "period": 100000,
+      "redundancy": 0
+    }
+  ]
+}

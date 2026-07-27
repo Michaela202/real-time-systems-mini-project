@@ -1,0 +1,3 @@
+Name,Jitter,BCET,WCET,Period,Deadline,PE
+T0,0,261,434,6100,6100,0
+T1,0,3083,5138,6200,6200,0

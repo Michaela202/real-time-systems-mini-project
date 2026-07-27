@@ -1,0 +1,3205 @@
+{
+  "delay_units": "MICRO_SECOND",
+  "routes": [
+    {
+        "flow_id": 0,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 1,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 2,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 3,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 4,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 5,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 6,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 7,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 8,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 9,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 10,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 11,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 12,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 13,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 14,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 15,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 16,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 17,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 18,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 19,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 20,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 21,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 22,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 23,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 24,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 25,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 26,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 27,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 28,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 29,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 30,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 31,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 32,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 33,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 34,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 35,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 36,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 37,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 38,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 39,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 40,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 41,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 42,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 43,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 44,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 45,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 46,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 47,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 48,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 49,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 50,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 51,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 52,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 53,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 54,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 55,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 56,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 57,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 58,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 59,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 60,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 61,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 62,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 63,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 64,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 65,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 66,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 67,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 68,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 69,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 70,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 71,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 72,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 73,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 74,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 75,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 76,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 77,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 78,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 79,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 80,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 81,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 82,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 83,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 84,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 85,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 86,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 87,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 88,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 89,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 90,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 91,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 92,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 93,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 94,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 95,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 96,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 97,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 98,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 99,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 100,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 101,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 102,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 103,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 104,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 105,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 106,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 107,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 108,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 109,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 110,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 111,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 112,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 113,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 114,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 115,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 116,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 117,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 118,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 119,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 120,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 121,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 122,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 123,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 124,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 125,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 126,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 127,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 128,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 129,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 130,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 131,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 132,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 133,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 134,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 135,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 136,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 137,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 138,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 139,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 140,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 141,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 142,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 143,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 144,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 145,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 146,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 147,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 148,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 149,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 150,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 151,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 152,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 153,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 154,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 155,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 156,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 157,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 2000.0
+    },
+    {
+        "flow_id": 158,
+        "paths": [
+            [
+                {
+                    "node": "ES1",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 6
+                },
+                {
+                    "node": "ES0",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    },
+    {
+        "flow_id": 159,
+        "paths": [
+            [
+                {
+                    "node": "ES0",
+                    "port": 0
+                },
+                {
+                    "node": "SW1",
+                    "port": 7
+                },
+                {
+                    "node": "ES1",
+                    "port": 0
+                }
+            ]
+        ],
+        "min_e2e_delay": 4000.0
+    }
+  ]
+}

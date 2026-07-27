@@ -1,0 +1,101 @@
+{
+  "delay_units": "MICRO_SECOND",
+  "streams": [
+    {
+      "id": 0,
+      "name": "H0",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 20000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 20000,
+      "redundancy": 0
+    },
+    {
+      "id": 1,
+      "name": "H1",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 20000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 20000,
+      "redundancy": 0
+    },
+    {
+      "id": 2,
+      "name": "H2",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 20000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 20000,
+      "redundancy": 0
+    },
+    {
+      "id": 3,
+      "name": "H3",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 20000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 20000,
+      "redundancy": 0
+    },
+    {
+      "id": 4,
+      "name": "M4",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 30000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 30000,
+      "redundancy": 0
+    },
+    {
+      "id": 5,
+      "name": "BE",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 100000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 0,
+      "size": 1500,
+      "period": 100000,
+      "redundancy": 0
+    }
+  ]
+}

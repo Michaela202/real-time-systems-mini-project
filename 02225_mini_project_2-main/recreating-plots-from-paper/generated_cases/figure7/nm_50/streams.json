@@ -1,0 +1,837 @@
+{
+  "delay_units": "MICRO_SECOND",
+  "streams": [
+    {
+      "id": 0,
+      "name": "H0",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 5000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 2,
+      "size": 120,
+      "period": 5000,
+      "redundancy": 0
+    },
+    {
+      "id": 1,
+      "name": "M1",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 2,
+      "name": "M2",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 3,
+      "name": "M3",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 4,
+      "name": "M4",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 5,
+      "name": "M5",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 6,
+      "name": "M6",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 7,
+      "name": "M7",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 8,
+      "name": "M8",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 9,
+      "name": "M9",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 10,
+      "name": "M10",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 11,
+      "name": "M11",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 12,
+      "name": "M12",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 13,
+      "name": "M13",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 14,
+      "name": "M14",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 15,
+      "name": "M15",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 16,
+      "name": "M16",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 17,
+      "name": "M17",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 18,
+      "name": "M18",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 19,
+      "name": "M19",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 20,
+      "name": "M20",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 21,
+      "name": "M21",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 22,
+      "name": "M22",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 23,
+      "name": "M23",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 24,
+      "name": "M24",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 25,
+      "name": "M25",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 26,
+      "name": "M26",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 27,
+      "name": "M27",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 28,
+      "name": "M28",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 29,
+      "name": "M29",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 30,
+      "name": "M30",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 31,
+      "name": "M31",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 32,
+      "name": "M32",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 33,
+      "name": "M33",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 34,
+      "name": "M34",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 35,
+      "name": "M35",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 36,
+      "name": "M36",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 37,
+      "name": "M37",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 38,
+      "name": "M38",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 39,
+      "name": "M39",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 40,
+      "name": "M40",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 41,
+      "name": "M41",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 42,
+      "name": "M42",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 43,
+      "name": "M43",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 44,
+      "name": "M44",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 45,
+      "name": "M45",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 46,
+      "name": "M46",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 47,
+      "name": "M47",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 48,
+      "name": "M48",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 49,
+      "name": "M49",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 50,
+      "name": "M50",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 250000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 1,
+      "size": 300,
+      "period": 250000,
+      "redundancy": 0
+    },
+    {
+      "id": 51,
+      "name": "BE",
+      "source": "ES0",
+      "destinations": [
+        {
+          "id": "ES1",
+          "deadline": 100000
+        }
+      ],
+      "type": "ISOCHRONOUS",
+      "PCP": 0,
+      "size": 1500,
+      "period": 100000,
+      "redundancy": 0
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "delay_units": "MICRO_SECOND",
+  "streams": [
+    {
+        "id": 0,
+        "name": "Stream0",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1500
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 95,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 1,
+        "name": "Stream1",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 119,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 2,
+        "name": "Stream2",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1259
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 102,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 3,
+        "name": "Stream3",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 121,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 4,
+        "name": "Stream4",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1851
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 120,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 5,
+        "name": "Stream5",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1998
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 105,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 6,
+        "name": "Stream6",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1603
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 97,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 7,
+        "name": "Stream7",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1338
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 118,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 8,
+        "name": "Stream8",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 89,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 9,
+        "name": "Stream9",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1734
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 2,
+        "size": 113,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 10,
+        "name": "Stream10",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1356
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 74,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 11,
+        "name": "Stream11",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1234
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 158,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 12,
+        "name": "Stream12",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 118,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 13,
+        "name": "Stream13",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 129,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 14,
+        "name": "Stream14",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1841
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 120,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 15,
+        "name": "Stream15",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 186,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 16,
+        "name": "Stream16",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1371
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 150,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 17,
+        "name": "Stream17",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 62,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 18,
+        "name": "Stream18",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1613
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 123,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 19,
+        "name": "Stream19",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 1,
+        "size": 99,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 20,
+        "name": "Stream20",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1951
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 151,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 21,
+        "name": "Stream21",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 150,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 22,
+        "name": "Stream22",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1480
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 78,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 23,
+        "name": "Stream23",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1498
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 143,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 24,
+        "name": "Stream24",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 85,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 25,
+        "name": "Stream25",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1875
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 146,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 26,
+        "name": "Stream26",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1854
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 90,
+        "period": 2000,
+        "redundancy": 0
+    },
+    {
+        "id": 27,
+        "name": "Stream27",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 119,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 28,
+        "name": "Stream28",
+        "source": "ES1",
+        "destinations": [
+            {
+                "id": "ES0",
+                "deadline": 1000
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 107,
+        "period": 1000,
+        "redundancy": 0
+    },
+    {
+        "id": 29,
+        "name": "Stream29",
+        "source": "ES0",
+        "destinations": [
+            {
+                "id": "ES1",
+                "deadline": 1032
+            }
+        ],
+        "type": "ISOCHRONOUS",
+        "PCP": 0,
+        "size": 142,
+        "period": 2000,
+        "redundancy": 0
+    }
+  ]
+}

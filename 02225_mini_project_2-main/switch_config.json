@@ -1,0 +1,22 @@
+{
+  "total_queues": 8,
+  "queue_assignments": [
+    {
+      "queue_index": 7,
+      "shaper_type": "CBS",
+      "PCP_list": [2],
+      "params": "idle_slope_percent=50; send_slope_percent=50"
+    },
+    {
+      "queue_index": 6,
+      "shaper_type": "CBS",
+      "PCP_list": [1],
+      "params": "idle_slope_percent=50; send_slope_percent=50"
+    },
+    {
+      "queue_index": 0,
+      "shaper_type": "StrictPriority",
+      "PCP_list": [0]
+    }
+  ]
+}
